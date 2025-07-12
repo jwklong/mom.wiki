@@ -1,0 +1,2 @@
+## I'm not appearing on the leaderboards!
+this can be caused by either two things, connecting to another server before on that profile, or having a goofans online ID. i dont have any built-in way to fix this yet, but you can use GooTool to remove the online ID from your profiles, and that should fix it.
